@@ -9,7 +9,7 @@ const Achievements: React.FC = () => {
   return (
     <section id="achievements" className="py-24">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col items-center justify-between gap-8 lg:flex-row mb-16">
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-end justify-between mb-16">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -17,8 +17,9 @@ const Achievements: React.FC = () => {
             viewport={{ once: true }}
             className="lg:max-w-xl"
           >
-            <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">Impact & Results</h2>
-            <p className="mt-4 text-lg text-gray-500">Measurable achievements and strategic milestones conquered during my projects.</p>
+            <span className="mb-4 block font-mono text-sm uppercase tracking-[4px] text-[#00F0FF]">Impact & Results</span>
+            <h2 className="text-4xl font-black tracking-[-2px] text-white uppercase sm:text-7xl">Achievements</h2>
+            <div className="mt-6 h-1 w-20 bg-[#00F0FF]" />
           </motion.div>
           
           <motion.div
@@ -26,17 +27,17 @@ const Achievements: React.FC = () => {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="flex items-center gap-4 rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+            className="flex items-center gap-4 border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
           >
             <div>
-              <p className="text-3xl font-bold text-white">Top 3</p>
-              <p className="font-mono text-[10px] uppercase tracking-wider text-gray-500">Strategic Impact</p>
+              <p className="text-3xl font-black text-white italic">Top 3</p>
+              <p className="font-mono text-[9px] uppercase tracking-wider text-[#00F0FF]">Strategic Impact</p>
             </div>
             <div className="h-10 w-[1px] bg-white/10" />
             <div className="flex -space-x-3">
               {[1, 2, 3].map((i) => (
-                <div key={i} className="flex h-10 w-10 items-center justify-center rounded-full border border-black bg-white text-black text-xs font-bold">
-                  0{i}
+                <div key={i} className="flex h-10 w-10 items-center justify-center border-2 border-black bg-white text-black text-[10px] font-black italic">
+                  TH0{i}
                 </div>
               ))}
             </div>
@@ -53,7 +54,7 @@ const Achievements: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="group relative overflow-hidden bg-white/5 border border-white/10 p-10 transition-all hover:bg-white/10"
+                className="group relative overflow-hidden bg-white/5 border border-white/10 p-6 sm:p-10 transition-all hover:bg-white/10"
               >
                 <div className="absolute left-0 top-0 h-full w-[2px] bg-[#00F0FF] scale-y-0 transition-transform duration-500 group-hover:scale-y-100" />
                 

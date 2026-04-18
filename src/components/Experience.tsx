@@ -17,8 +17,8 @@ const Experience: React.FC = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <span className="mb-4 block font-mono text-sm uppercase tracking-[4px] text-[#00F0FF]">Chronicles</span>
-          <h2 className="mb-4 text-4xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Experience</h2>
+          <span className="mb-4 block font-mono text-[10px] sm:text-sm uppercase tracking-[4px] text-[#00F0FF]">Chronicles</span>
+          <h2 className="mb-4 text-3xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Experience</h2>
           <div className="h-1 w-20 bg-[#00F0FF]" />
         </motion.div>
 
@@ -31,7 +31,7 @@ const Experience: React.FC = () => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
               className={cn(
-                "group overflow-hidden rounded-3xl border transition-all duration-500",
+                "group overflow-hidden rounded-2xl sm:rounded-3xl border transition-all duration-500",
                 expandedIndex === index 
                   ? "border-white/20 bg-white/5 backdrop-blur-md" 
                   : "border-white/5 bg-transparent hover:border-white/10 hover:bg-white/[0.02]"
@@ -39,19 +39,19 @@ const Experience: React.FC = () => {
             >
               <button
                 onClick={() => setExpandedIndex(expandedIndex === index ? null : index)}
-                className="flex w-full flex-col p-8 text-left sm:flex-row sm:items-center sm:justify-between"
+                className="flex w-full flex-col p-5 sm:p-8 text-left sm:flex-row sm:items-center sm:justify-between"
               >
-                <div className="flex items-center gap-6">
-                  <div className="flex h-16 w-16 items-center justify-center border border-[#00F0FF]/20 text-[#00F0FF] transition-colors group-hover:bg-[#00F0FF]/10">
-                    <Briefcase className="h-6 w-6" />
+                <div className="flex items-center gap-4 sm:gap-6">
+                  <div className="flex h-12 w-12 sm:h-16 sm:w-16 shrink-0 items-center justify-center border border-[#00F0FF]/20 text-[#00F0FF] transition-colors group-hover:bg-[#00F0FF]/10">
+                    <Briefcase className="h-5 w-5 sm:h-6 sm:w-6" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-black text-white uppercase tracking-tight leading-none">{exp.role}</h3>
-                    <p className="mt-1 font-mono text-[10px] uppercase tracking-[2px] text-white/40">{exp.company}</p>
+                    <h3 className="text-lg sm:text-2xl font-black text-white uppercase tracking-tight leading-none">{exp.role}</h3>
+                    <p className="mt-1 font-mono text-[9px] sm:text-[10px] uppercase tracking-[2px] text-white/40">{exp.company}</p>
                   </div>
                 </div>
                 
-                <div className="mt-4 flex flex-wrap items-center gap-4 text-xs font-medium text-gray-500 sm:mt-0">
+                <div className="mt-4 flex flex-wrap items-center gap-3 sm:gap-4 text-[10px] sm:text-xs font-medium text-gray-500 sm:mt-0">
                   <div className="flex items-center gap-1.5">
                     <Calendar className="h-3.5 w-3.5" />
                     {exp.dates}

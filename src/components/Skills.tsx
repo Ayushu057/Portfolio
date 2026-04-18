@@ -21,12 +21,13 @@ const Skills: React.FC = () => {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-3">
           {resumeData.skills.map((skillGroup, index) => (
             <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, delay: index * 0.1 }}
-          viewport={{ once: true }}
-          className="relative border border-white/10 bg-white/5 p-10 backdrop-blur-sm"
-        >
+              key={index}
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              viewport={{ once: true }}
+              className="relative border border-white/10 bg-white/5 p-6 sm:p-10 backdrop-blur-sm"
+            >
           <div className="absolute -top-3 left-6 border border-[#00F0FF] bg-black px-4 py-1 text-[#00F0FF]">
             <span className="text-[10px] font-bold uppercase tracking-[2px]">{skillGroup.category}</span>
           </div>

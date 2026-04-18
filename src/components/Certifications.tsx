@@ -14,8 +14,8 @@ const Certifications: React.FC = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <span className="mb-4 block font-mono text-sm uppercase tracking-[4px] text-[#00F0FF]">Verification</span>
-          <h2 className="text-4xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Certifications</h2>
+          <span className="mb-4 block font-mono text-[10px] sm:text-sm uppercase tracking-[4px] text-[#00F0FF]">Verification</span>
+          <h2 className="text-3xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Certifications</h2>
           <div className="mt-4 h-1 w-20 bg-[#00F0FF]" />
         </motion.div>
 

@@ -35,11 +35,11 @@ const ProjectCard: React.FC<{ project: any; index: number }> = ({ project, index
     >
       <motion.div
         style={{ rotateX, rotateY }}
-        className="relative overflow-hidden border border-white/10 bg-white/5 p-8 backdrop-blur-xl transition-all group-hover:border-[#00F0FF]/30 group-hover:bg-white/10 h-full"
+        className="relative overflow-hidden border border-white/10 bg-white/5 p-6 sm:p-8 backdrop-blur-xl transition-all group-hover:border-[#00F0FF]/30 group-hover:bg-white/10 h-full"
       >
         <div className="flex items-center justify-between mb-6">
-          <div className="flex h-12 w-12 items-center justify-center border border-white/10 text-[#00F0FF]">
-            <Folder className="h-6 w-6" />
+          <div className="flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center border border-white/10 text-[#00F0FF]">
+            <Folder className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex gap-4">
             <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#00F0FF] transition-colors">
@@ -51,7 +51,7 @@ const ProjectCard: React.FC<{ project: any; index: number }> = ({ project, index
           </div>
         </div>
 
-        <h3 className="text-2xl font-black leading-tight text-white uppercase tracking-tight group-hover:text-[#00F0FF] transition-colors min-h-[4rem]">
+        <h3 className="text-xl sm:text-2xl font-black leading-tight text-white uppercase tracking-tight group-hover:text-[#00F0FF] transition-colors min-h-[4rem]">
           {project.title}
         </h3>
         
@@ -94,8 +94,8 @@ const Projects: React.FC = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <span className="mb-4 block font-mono text-sm uppercase tracking-[4px] text-[#00F0FF]">Portfolio</span>
-          <h2 className="mb-4 text-4xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Selected Projects</h2>
+          <span className="mb-4 block font-mono text-[10px] sm:text-sm uppercase tracking-[4px] text-[#00F0FF]">Portfolio</span>
+          <h2 className="mb-4 text-3xl font-extrabold tracking-[-2px] text-white uppercase sm:text-7xl">Selected Projects</h2>
           <div className="h-1 w-20 bg-[#00F0FF]" />
         </motion.div>
 
